@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10090d">
+  <title>A Letter For You ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="hearts" aria-hidden="true"></div>
+
+  <main class="page">
+    <section class="intro" id="intro">
+      <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+      <h1>For you,<br><em>my love.</em></h1>
+      <p class="intro-copy">I have something I want you to read.<br>Open it whenever you're ready. ❤️</p>
+
+      <button class="envelope-button" id="openLetter" aria-label="Open your letter">
+        <span class="envelope-glow"></span>
+        <span class="envelope">
+          <span class="envelope-back"></span>
+          <span class="letter-preview"><span>For my favourite person</span><b>♡</b></span>
+          <span class="envelope-front"></span>
+          <span class="envelope-flap"></span>
+          <span class="wax-seal">♡</span>
+        </span>
+        <span class="tap-label">TAP TO OPEN</span>
+      </button>
+      <p class="small-note">Made with love, just for you.</p>
+    </section>
+
+    <section class="letter-section hidden" id="letterSection">
+      <p class="eyebrow">A LETTER FROM MY HEART</p>
+      <h2>I'm sorry, <em>Rihanna.</em></h2>
+
+      <div class="photo-frame">
+        <img src="our-photo.jpg" alt="A favourite photo of us together" id="couplePhoto">
+        <span class="photo-caption">one of my favourite memories ♡</span>
+      </div>
+
+      <article class="letter-card">
+        <p class="salutation">My love,</p>
+        <div id="typedMessage" class="message"></div>
+        <p class="signature">With all my love,</p>
+        <p class="signature-name">Ikzaz <span>🤍</span></p>
+      </article>
+
+      <p class="closing">No matter what, the memories we made will always mean so much to me. ❤️</p>
+      <button class="replay-button" id="replay">Read it again ↗</button>
+    </section>
+  </main>
+
+  <button class="music-button" id="musicToggle" aria-label="Play background music">
+    <span id="musicIcon">♫</span><span id="musicText">Play music</span>
+  </button>
+  <audio id="backgroundMusic" src="music.mp3" loop preload="none"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
